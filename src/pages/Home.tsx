@@ -207,6 +207,68 @@ export default function Home() {
     marginBottom: '40px',
   };
 
+  const platformsStripStyle: React.CSSProperties = {
+    display: 'flex',
+    flexWrap: 'wrap',
+    gap: '8px',
+    justifyContent: 'center',
+    marginBottom: '40px',
+    backgroundColor: '#121216',
+    padding: '12px',
+    borderRadius: '12px',
+    border: '1px solid #27272a',
+  };
+
+  const platformPillStyle: React.CSSProperties = {
+    backgroundColor: '#27272a',
+    color: '#fff',
+    padding: '4px 12px',
+    borderRadius: '9999px',
+    fontSize: '0.9rem',
+  };
+
+  const reviewsContainerStyle: React.CSSProperties = {
+    display: 'flex',
+    flexWrap: 'wrap',
+    gap: '20px',
+    justifyContent: 'center',
+    marginBottom: '40px',
+  };
+
+  const reviewCardStyle: React.CSSProperties = {
+    backgroundColor: '#121216',
+    borderRadius: '8px',
+    padding: '12px',
+    border: '1px solid #27272a',
+    width: '260px',
+    textAlign: 'center',
+  };
+
+  const reviewTitleStyle: React.CSSProperties = {
+    fontWeight: 'bold',
+    marginBottom: '8px',
+    color: '#06b6d4',
+  };
+
+  const floatingButtonStyle: React.CSSProperties = {
+    position: 'fixed',
+    bottom: '20px',
+    right: '20px',
+    background: 'linear-gradient(90deg, #a855f7, #06b6d4)',
+    border: 'none',
+    borderRadius: '50%',
+    width: '56px',
+    height: '56px',
+    color: '#fff',
+    fontSize: '24px',
+    cursor: 'pointer',
+    boxShadow: '0 4px 12px rgba(0,0,0,0.4)',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    zIndex: 1000,
+  };
+
   const faqCardStyle: React.CSSProperties = {
     backgroundColor: '#121216',
     borderRadius: '8px',
@@ -347,6 +409,45 @@ export default function Home() {
         </section>
 
         {/* Footer */}
+{/* Supported OTT & Digital Platforms Strip */}
+<div style={platformsStripStyle}>
+  <span style={platformPillStyle}>Netflix 4K</span>
+  <span style={platformPillStyle}>Prime Video</span>
+  <span style={platformPillStyle}>Hotstar Super</span>
+  <span style={platformPillStyle}>SonyLIV</span>
+  <span style={platformPillStyle}>YouTube Premium</span>
+  <span style={platformPillStyle}>Canva Pro</span>
+</div>
+
+{/* Live Customer Trust & Recent Deliveries Section */}
+<div style={reviewsContainerStyle}>
+  <div style={reviewCardStyle}>
+    <h4 style={reviewTitleStyle}>Chennai</h4>
+    <p>5‑minute Telegram activation</p>
+    <p>UPI payment ease</p>
+    <p>Instant replacement support</p>
+  </div>
+  <div style={reviewCardStyle}>
+    <h4 style={reviewTitleStyle}>Bengaluru</h4>
+    <p>5‑minute Telegram activation</p>
+    <p>UPI payment ease</p>
+    <p>Instant replacement support</p>
+  </div>
+  <div style={reviewCardStyle}>
+    <h4 style={reviewTitleStyle}>Mumbai</h4>
+    <p>5‑minute Telegram activation</p>
+    <p>UPI payment ease</p>
+    <p>Instant replacement support</p>
+  </div>
+</div>
+
+<footer style={footerStyle}>
+  <p>Ready to join? Connect with us on Telegram.</p>
+  <button style={footerLinkStyle} onClick={handleTelegramClick}>Join Telegram</button>
+</footer>
+
+{/* Floating Telegram Quick-Order Button */}
+<button style={floatingButtonStyle} onClick={handleTelegramClick}>✉️</button>
         <footer style={footerStyle}>
           <p>Ready to join? Connect with us on Telegram.</p>
           <button style={footerLinkStyle} onClick={handleTelegramClick}>Join Telegram</button>
